@@ -96,8 +96,8 @@ p{margin:0}
 .card{display:flex;flex-direction:column;min-width:0;background:var(--bg);border:1px solid var(--line-strong);text-decoration:none;color:inherit}
 .card.contained{background:var(--surface);border-color:transparent}
 .card.filled{background:var(--bg);border-color:transparent}
-.card .inner{display:grid;gap:16px;align-content:start;padding:var(--card-pad);flex:1}
-.card .action{margin-top:auto;padding-top:48px;font-weight:600;font-size:var(--label);display:inline-flex;gap:6px;align-items:center}
+.card .inner{display:flex;flex-direction:column;gap:16px;padding:var(--card-pad);flex:1}
+.card .action{margin-top:auto;align-self:flex-start;padding-top:48px;font-weight:600;font-size:var(--label);display:inline-flex;gap:6px;align-items:center}
 .card .action span{transition:transform .2s}
 a.card{transition:border-color .2s, box-shadow .2s}
 a.card:hover{border-color:var(--fg)}
